@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>For Saanvi</title>
+    <link rel="icon" href="data:,">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="lily">
+        <div class="stage"><canvas id="c" tabindex="0"
+                aria-label="Lily bouquet. Drag or use arrow keys to rotate."></canvas>
+            <p id="load" role="status">Gathering your lilies…</p>
+        </div>
+        <div id="ask" hidden>
+            <h1 id="q" aria-live="polite">Are you ready?</h1>
+            <div id="zone"><button id="no">No</button><button id="go" hidden>Okay, let's go ❤️</button></div>
+        </div>
+    </section>
+    <main hidden>
+        <section id="rose"><iframe title="A rose for you" allow="autoplay"></iframe>
+            <p class="hint">scroll down, slowly ↓</p>
+        </section>
+        <section id="letter">
+            <div class="sticky">
+                <article></article>
+            </div>
+        </section>
+        <section id="cal">
+            <h2>Twelve little months</h2>
+            <div id="card" tabindex="0" aria-live="polite"></div>
+            <nav><button id="prev" aria-label="Previous month">‹</button><span id="mname"></span><button id="next"
+                    aria-label="Next month">›</button></nav>
+            <div id="deck">
+                <div class="reels"><i></i><span id="now">Sound is off</span><i></i></div>
+                <ol id="songs"></ol>
+                <div class="ctl"><button id="play">Enable sound</button><input id="vol" type="range" min="0" max="1"
+                        step=".05" value=".7" aria-label="Volume"></div>
+            </div>
+            <h2>Lets have some angoor and wine under the table huh?</h2>
+        </section>
+        <!-- <section id="res">
+            <h2>Our little things this year</h2>
+            <div></div>
+        </section>
+        <section id="end"><button id="star" aria-label="One more thing">✦</button>
+            <p id="secret" aria-live="polite"></p>
+        </section> -->
+    </main>
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
